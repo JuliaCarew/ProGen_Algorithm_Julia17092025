@@ -1,37 +1,18 @@
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
 
 public abstract class Block : MonoBehaviour
 {
-    public GameObject currentBlock = null;
+    public Vector2Int GridPosition; // X Z position in the grid
+    protected Block[,] worldGrid; // 2D array on X Z axes
 
-    public static Vector3 blockSize = new Vector3(1, 1, 1);
-
-    Block[] blocks = new Block[1];
-
-    public virtual void Start()
+    public void Initialize(Block[,] grid, Vector2Int position)
     {
-        currentBlock = this.gameObject;
-       
+        worldGrid = grid;
+        GridPosition = position;
     }
-
-    public virtual void Update()
-    {
-        
-    }
-
-        public virtual bool CheckForNeighbor(Block blockCheck)
-        {
-            
-            return false;
-        }       
-
-        public virtual void PlaceBlock(GameObject blocktoPlace)
-        {
-            Debug.Log("Dirt: placing");
-            Instantiate(blocktoPlace, blockSize, Quaternion.identity);
-        }
 }
 
 

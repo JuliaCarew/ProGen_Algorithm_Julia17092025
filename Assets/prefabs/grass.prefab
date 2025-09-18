@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 9106039854575642011}
   - component: {fileID: 7363531487748967005}
   - component: {fileID: 6651272456224934944}
-  - component: {fileID: 8923009339401286706}
+  - component: {fileID: 3795559881124528209}
   m_Layer: 0
   m_Name: grass
   m_TagString: grass
@@ -109,7 +109,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &8923009339401286706
+--- !u!114 &3795559881124528209
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -118,13 +118,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8177564455536040257}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87a94c3324ead48b3e619ba28de5a0, type: 3}
+  m_Script: {fileID: 11500000, guid: a37921bd45efa1f4c9b23242af9c71dc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  grass: {fileID: 0}
-  rock: {fileID: 0}
-  water: {fileID: 0}
-  mountain: {fileID: 0}
-  dirt: {fileID: 0}
-  currentBlock: {fileID: 0}
-  blockSize: {x: 1, y: 1, z: 1}
+  GridPosition: {x: 0, y: 0}
